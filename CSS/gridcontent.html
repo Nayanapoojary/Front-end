@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer Blog</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdfdfd;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-areas:
+        "header"
+        "sidebar"
+        "content"
+        "ads"
+        "footer";
+      grid-gap: 15px;
+      padding: 15px;
+    }
+
+    header {
+      grid-area: header;
+      background: #2196F3;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+
+    nav {
+      grid-area: sidebar;
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    nav h3 {
+      margin-top: 0;
+    }
+
+    nav p {
+      margin: 8px 0;
+      cursor: pointer;
+      color: #2196F3;
+      font-weight: bold;
+    }
+
+    main {
+      grid-area: content;
+      background: #e3f2fd;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    main h2 {
+      margin-top: 0;
+    }
+
+    aside {
+      grid-area: ads;
+      background: #ffeb3b;
+      padding: 20px;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    footer {
+      grid-area: footer;
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 6px;
+    }
+
+    /* Responsive layouts */
+    @media (min-width: 576px) {
+      .grid-container {
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+          "header header"
+          "sidebar content"
+          "ads footer";
+      }
+    }
+
+    @media (min-width: 768px) {
+      .grid-container {
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-areas:
+          "header header header"
+          "sidebar content ads"
+          "footer footer footer";
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <header>✈️ Travel Explorer Blog</header>
+    <nav>
+      <h3>Destinations</h3>
+      <p>Europe</p>
+      <p>Asia</p>
+      <p>America</p>
+      <p>Africa</p>
+    </nav>
+    <main>
+      <h2>Latest Adventure</h2>
+      <p>Join me as I explore the hidden gems of Bali. From serene beaches to vibrant culture, this journey is unforgettable.</p>
+    </main>
+    <aside>🌍 Sponsored Trips & Deals</aside>
+    <footer>© 2026 Travel Explorer | Follow us on Instagram</footer>
+  </div>
+</body>
+</html>

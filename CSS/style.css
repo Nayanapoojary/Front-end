@@ -1,0 +1,11 @@
+      /*External css file*/
+      p{
+            color:yellow;
+            background-color: violet;
+            text-align: center;
+        }
+        h1 {
+            color:blue;
+            text-decoration: underline;
+            text-align: center;
+        }

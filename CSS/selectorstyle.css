@@ -1,0 +1,46 @@
+/*specificity Hierarchy (highest to lowest)*
+1. Inline styles (added directly to an HTML element)
+ - e.g., style="color
+2. IDs
+ - e.g., #para
+3. Classes, attributes, and pseudo-classes
+ - e.g., .redpara, [type="text"], :hover */ 
+
+/* Universal selector */
+
+* {
+    font-style: italic;
+    color:blueviolet
+}
+
+/* Type/Tag selector */
+h3 {
+    text-align: center;
+}
+
+p {
+    background-color: lightgray;
+}
+
+/* ID selector */
+#para {
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* Class selector */
+.redpara {
+    color: red;
+    font-size: 20px;
+}
+
+.line{
+    text-decoration: underline;
+}
+
+/* Grouping selector */
+h1,h3,h5 {
+    background-color:aquamarine;
+}
+
+/*Atribute selector */
